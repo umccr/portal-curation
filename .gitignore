@@ -46,3 +46,78 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
+
+# ---------------------------------------------------------------------------
+# From OrcaBus/orca-ui-v2
+# ---------------------------------------------------------------------------
+
+# Logs
+logs
+*.log
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and build folders
+node_modules
+.pnp.js
+dist
+dist-ssr
+*.local
+build/*
+build.zip
+*build
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# https://yarnpkg.com/getting-started/qa#which-files-should-be-gitignored
+!.yarn/sdks
+
+# pnpm local package cache folder https://pnpm.io/cli/store
+.pnpm-store
+
+# Local git worktrees
+/.worktrees/
+
+# storybook
+*.storybook.log
+storybook-static/*
+storybook-static.zip
+
+# python
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.venv/
+
+# Ignore response.json for local deployment
+response.json
+
+# Ignore Vite visualizer
+stats.html
+
+# Ignore AI agents files and skills
+.github/skills
+.github/agents
+.github/hooks
+.agents
+.claude
+.cursor
+.impeccable
+.codex
+
+DESIGN.md
+PRODUCT.md
+skills-lock.json
+
+# ignore superpower files
+docs/superpower
