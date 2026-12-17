@@ -1,0 +1,9 @@
+# pnpm blocks dependency lifecycle (postinstall) scripts by default; nothing this app needs at
+# build or test time requires one, so none are allowed.
+#
+# Security overrides carried over from orca-ui-v2 (the ones that still match a dependency). Drop an
+# entry once no resolved version can fall in its vulnerable range.
+overrides:
+  fast-xml-parser@>=5.9.3 <5.10.1: ^5.10.1
+  js-yaml@>=4.0.0 <4.3.1: ^4.3.1
+  undici@<6.27.0: ^6.27.0
